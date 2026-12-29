@@ -98,3 +98,9 @@ The changes and the mistakes found are listed in [CHANGES.md](CHANGES.md).
 Built by a team of five students at the German University in Cairo. This copy is published by Abdelhamid Thabet, one of the five. The other names will be added when each member agrees.
 
 The arm is based on an existing 3D model, *Robotic Arm magnibot*, found on GrabCAD. In SolidWorks, the team replaced the gripper with a piercing tool and designed the housing that connects it to the servo.
+
+## License
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+This project is under the [MIT License](LICENSE), with the agreement of the whole team. It does not cover the original GrabCAD model or the parts of the arm that come from it.
